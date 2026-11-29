@@ -13,16 +13,25 @@ header .language-switch {
 }
 .language-switch .selected, .language-switch:hover { color: var(--gold); }
 .language-switch:focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
-html:lang(en) :is(h1,h2,h3,.quote) { white-space: normal; text-wrap: balance; overflow-wrap: break-word; }
-html:lang(en) p { word-break: normal; }
+html:not(:lang(zh)) :is(h1,h2,h3,.quote) { white-space: normal; text-wrap: balance; overflow-wrap: break-word; }
+html:not(:lang(zh)) p { word-break: normal; }
 @media (min-width:761px) and (max-width:1150px) {
-  html:lang(en) header { padding-inline: 2vw; gap: 12px; }
-  html:lang(en) header nav { gap: 12px; }
-  html:lang(en) header nav a { font-size: 12px; }
+  html:not(:lang(zh)) header { padding-inline: 2vw; gap: 12px; }
+  html:not(:lang(zh)) header nav { gap: 12px; }
+  html:not(:lang(zh)) header nav a { font-size: 12px; }
 }
 @media (max-width:760px) {
   header .language-switch { margin-left: 12px; }
   header .menu { margin-left: auto; }
-  html:lang(en) h1 { font-size: clamp(2.4rem, 9vw, 4rem); }
-  html:lang(en) h2 { font-size: clamp(1.85rem, 7vw, 3rem); }
+  html:not(:lang(zh)) h1 { font-size: clamp(2.4rem, 9vw, 4rem); }
+  html:not(:lang(zh)) h2 { font-size: clamp(1.85rem, 7vw, 3rem); }
 }
+
+.locale-picker { position:relative; flex:none; z-index:12; }
+.locale-picker summary { display:flex; gap:.45em; align-items:center; min-height:42px; padding:0 .75em; border:1px solid var(--gold); color:var(--paper); cursor:pointer; font-size:14px; list-style:none; }
+.locale-picker summary::-webkit-details-marker { display:none; }
+.locale-picker > div { position:absolute; right:0; top:100%; min-width:10rem; max-height:70vh; overflow:auto; background:var(--bg); border:1px solid var(--gold); padding:.35rem; }
+.locale-picker a { display:block; padding:.55em .8em; color:var(--paper); }
+.locale-picker a:hover,.locale-picker a:focus-visible,.locale-picker a[aria-current] { background:#ffffff10; color:var(--gold); }
+header:has(.locale-picker[open]) { z-index:20; }
+@media(max-width:760px){.locale-picker{margin-left:10px}}
