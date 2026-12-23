@@ -1,0 +1,24 @@
+
+.kp-face{position:absolute;inset:-4%;width:108%;height:108%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #d5b786,0 0 15px #071518;transition:transform .3s}
+a:is(:hover,:focus-visible)>.kp-face{transform:scale(1.23)}
+a:has(.kp-face):is(:hover,:focus-visible){z-index:7}
+#artists .commons-spot:has(.kp-face) span,.spot:has(.kp-face) span{top:118%;white-space:normal;width:140px;text-align:center;font:15px/1.5 Georgia,serif;padding:4px;color:#fff;border-radius:5px}
+.kp-title{display:block;width:fit-content;font:normal clamp(20px,2.5vw,32px)/1.5 Georgia,"Songti SC",serif;color:#ebd4a8;text-decoration:none;margin:1em 0 .5em}
+.kp-title small{display:block;font-size:15px;letter-spacing:.09em;color:#c2d5cf}
+.kp-title:hover{color:white}
+body.k{margin:0;background:radial-gradient(ellipse at 15% 12%,#163638,transparent 48%),#061417;color:#f3ebdb;font:17px/1.95 Georgia,"Songti SC",serif}
+.k main{width:min(88%,1100px);margin:auto;padding:2em 0 6em}
+.k a,.k small,.k button{color:#dbbf8b;text-decoration:none;letter-spacing:.065em}
+.k img,.k video{display:block;width:100%;object-fit:cover}
+.k header{display:grid;grid-template-columns:1fr 38%;gap:7%;align-items:center;margin:3rem 0}
+.k header img{aspect-ratio:4/5;object-position:center 10%;border-radius:50% 50% 3px 3px}
+.k h1,.k h2{font-weight:400;line-height:1.25;margin:.4em 0}
+.k h1{font-size:clamp(36px,5vw,68px)}
+.k p{color:#c5d6d2;max-width:35em}
+.k section{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;border-top:1px solid #a58d5c66;padding:3em 0}
+.k article{scroll-margin:1em}
+.k article:target h2{color:#efcc8f}
+.k article img{aspect-ratio:4/5;object-position:center 20%;margin-bottom:1.2em}
+.k footer{position:relative;margin:1em auto 2em}
+.k button{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#051416df;border:1px solid;border-radius:3em;padding:.85em 1.4em;font:inherit;cursor:pointer;white-space:nowrap}
+@media(max-width:740px){.k header,.k section{display:block}.k header img{max-height:440px}.k article{margin-bottom:3em}.k section{padding-bottom:0}.k button{font-size:14px}}
